@@ -4,3 +4,4 @@ linha 2 - Branch funcionalidade 2
 =======
 linha 2 - Branch funcionalidade 1
 >>>>>>> funcionalidade1
+Nova alteração na branch novabranch
